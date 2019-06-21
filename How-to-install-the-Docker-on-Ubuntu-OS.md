@@ -24,4 +24,14 @@ Next, it’s recommended to uninstall any old Docker software before proceeding.
 Use the command:
 > sudo apt-get remove docker docker-engine docker.io
 
+**Step 3: Install Docker**
 
+To install Docker on Ubuntu, in the terminal window enter the command:
+> sudo apt install docker.io
+
+**Step 4: Start and Automate Docker**
+
+The Docker service needs to be setup to run at startup. To do so, type in each command followed by enter:
+
+> sudo systemctl start docker
+> sudo systemctl enable docker
