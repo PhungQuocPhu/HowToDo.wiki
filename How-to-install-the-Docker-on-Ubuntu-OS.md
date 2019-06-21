@@ -1,1 +1,2 @@
-Welcome to the HowToDo wiki!
+About Docker: we have 2 dockers: 
+There are two versions of Docker – Docker CE (Community Edition) and Docker EE (Enterprise Edition). If you have a small-scale project, or you’re just learning, you’ll want to use Docker CE.
