@@ -16,6 +16,7 @@ Docker software repositories (optional)
 As usual, it’s a good idea to update the local database of software to make sure you’ve got access to the latest revisions.
 Therefore, open a terminal window and type:
 > sudo apt-get update
+
 Allow the operation to complete.
 
 **Step 2: Uninstall Old Versions of Docker**
